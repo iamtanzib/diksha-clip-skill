@@ -140,3 +140,11 @@ So:
 - **Decide once.** Design thinking goes into the plan table; build and patch rounds implement it.
 - No research, no registry browsing, no doc reading unless a step fails. If notes are vague, ask one precise question.
 - After delivery, run `python -I ~/.claude/skills/diksha-clip/tools/usage.py` and add its one-line total to the clip's log entry.
+
+## Editable in Cutroom (so the editor can change it by hand)
+Cutroom opens this HyperFrames code as layers the editor moves, retypes and re-times, and writes those edits back into the code. Keep it editable; it costs nothing extra:
+- Give every element that shows, moves or holds text an `id`; put timed blocks on `class="clip" data-start data-duration`.
+- Animate with GSAP calls on the main timeline with literal values where you can: `tl.to("#id", { y: 0, duration: 0.6, ease: "power2.out" }, 1.2)` (a number for the position, not a computed one).
+- One plain text per element (no mixed child tags) for anything the editor may retype.
+- Keep `crEase(...)` eases and the `<script data-cutroom="ease">` helper if present: they are curves the editor set in the graph editor.
+- Read "Human edits (keep these)" in HANDOFF.md and keep those values unless a note asks to change them.
