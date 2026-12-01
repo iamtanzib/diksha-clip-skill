@@ -1,6 +1,14 @@
 # Animations already used (newest first)
 Append one block per delivered clip. Before storyboarding, avoid repeating a concept + motion pair from the last ~10 clips.
 
+## Shawn VO intro 16:9 (full-frame graphics, no camera) - 2026-12-02, final 4K after round 3 (v4)
+- dot -> photo -> GitHub contribution grid lights up -> cells drop into a $0 Stripe-style line -> line becomes the channel tab divider
+- real YouTube channel grid scroll, under-500 counts swept; tile grows into the watch page player (real video plays); Up next thumb grows into player
+- compact one-line blue views pill (24,517 / 225,075 views); Google Calendar Day view (evening record slot + 9-5 "AI Engineer")
+- slots -> FigJam stickies, Shawn's avatar cursor drags the Gemini sticky out -> real video card -> live-test screen recording
+- Rejected: YouTube loading bar + black spinner (both clicks), giant views card, badge pops, camera shakes, fast camera
+- usage (last round + final session): Bash 25, Read 6, 1 4K render
+
 ## Tushar Clip 5 (studio, half) - 2026-11-12, final 4K after round 3
 - Flight-path intro: India / Germany pills + dashed arc, Tushar SVG Memoji rides it on each "go back to", sways on "identity", "?" on "belong";
   flags -> line-icon hearts -> houses (editor: Apple emoji hearts/houses = cringe); loop closes on "both places"; Germany pill -> Mom card -> level slider
